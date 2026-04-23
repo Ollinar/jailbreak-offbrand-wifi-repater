@@ -1,4 +1,4 @@
-This is mainly a back, incase I need to reset what I have
+This is mainly a back up, incase I need to reset what I have
 
 The scripts are used to change the root password on the device.
 After that do what you want
